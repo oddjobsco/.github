@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="odd-jobs-logo-white.svg">
-    <img src="odd-jobs-logo.svg" width="200" alt="Odd Jobs">
-  </picture>
+  <img src="odd-jobs-avatar.svg" width="260" alt="Odd Jobs">
 </p>
 
 <p align="center"><strong>We got a little carried away.</strong></p>
