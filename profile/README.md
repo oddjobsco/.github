@@ -2,4 +2,4 @@
 
 | Job | Name | What it is |
 |---|---|---|
-| 001 | **[Gumdrop](https://gumdrop.fun/?s=github)** | A daily 60-second word game. Same board for everyone. One word is secretly golden. |
+| 001 | **[MCAT Review](https://github.com/oddjobsco/mcat-review)** | An Anki add-on that puts your deck on the real MCAT exam screen. Highlight, strike out, flag, review. |
